@@ -31,7 +31,7 @@ All LEDs are white. All effects are brightness, PWM duty cycle, and timing patte
 
 ## Hardware
 
-Six custom PCB designs (seven boards total), all designed in EasyEDA. Gerbers, BOMs, and pick-and-place files are in `enterprise documentation/PCB Design/`.
+Six custom PCB designs (seven boards total), all designed in EasyEDA. Schematics (PDF), Gerbers, BOMs, and pick-and-place files are in `enterprise documentation/PCB Design/`.
 
 **Single power source option:** The EngRoom and Neck PCBs use wider 0.8–1mm VCC/GND traces than the rest of the boards, sized to carry the full model's power if you'd rather not run separate battery boxes. Route: drill a hole through the stand mount to run wires hidden from the stand into EngRoom's 2-pin JST connector → through the EngRoom PCB → out the FFC to the Neck PCB's 2-pin connector, reusing the same connector that would normally be power-in from a local neck battery → out through the neck to the spare 2-pin JST connector on Bridge PCB3, which is unused in the normal build → power wiring from there is the same as the original build. This wires the two sections together permanently — the model can no longer be physically separated into saucer and stardrive once this is done. The 2-pin connectors that come with the kit's battery boxes can be reused to make the jumper needed to run power from the Neck PCB to the Bridge PCB3 — or if you don't want to cut the wiring off the battery boxes, the connectors are standard JST and can be ordered from Amazon or a parts supplier of your choice.
 
@@ -88,7 +88,7 @@ Normal operation: WiFi off, ESP-NOW on channel 1.
 | `Bridge_NVS_Clear/` | Utility — wipes Bridge WiFi credentials from NVS |
 | `EngRoom_NVS_Clear/` | Utility — wipes EngRoom WiFi credentials from NVS |
 | `MAC_address_retriver/` | Utility — reads and prints a board's MAC address |
-| `enterprise documentation/PCB Design/` | Gerbers, BOMs, pick-and-place for all 6 board designs |
+| `enterprise documentation/PCB Design/` | Schematics, Gerbers, BOMs, pick-and-place for all 6 board designs |
 | `enterprise documentation/Data Pad stl/` | DataPad PADD case STL files |
 | `enterprise documentation/Warp_Core/` | Original Thingiverse WarpCore design archive (see below) |
 | `enterprise documentation/pcbs test prints/` | PCB test-fit prints — print before ordering boards |

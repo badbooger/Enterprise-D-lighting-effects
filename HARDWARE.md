@@ -535,21 +535,19 @@ Original board photos retained for reference wiring layout.
 
 ---
 
-## PCB Gerber Files
+## PCB Gerber & Schematic Files
 
-Located in `enterprise documentation/PCB Design/`:
+Located in `enterprise documentation/PCB Design/`. Schematics are PDF exports from EasyEDA (added 2026-11-29).
 
-| Gerber zip | BOM | Pick & Place | Description |
-|------------|-----|--------------|-------------|
-| BridgePCB1.zip | BOM_BridgePCB1.xlsx | PickAndPlace_BridgePCB1.xlsx | Saucer PCB 1 |
-| BridgePCB2.zip | BOM_BridgePCB2.xlsx | PickAndPlace_BridgePCB2.xlsx | Saucer PCB 2 (ESP32-S3, regulators, USB-C) |
-| BridgePCB3.zip | BOM_BridgePCB3.xlsx | PickAndPlace_BridgePCB3.xlsx | Saucer PCB 3 (DY-SV17F sound player) |
-| EngRoomPCB.zip | BOM_EngRoomPCB.xlsx | PickAndPlace_EngRoomPCB.xlsx | Engine room PCB (Xiao ESP32-C3) |
-| Engroom Photon 2x.zip | BOM_Engroom Photon 2x.xlsx | PickAndPlace_Engroom Photon 2x.xlsx | Engine room PCB variant — adds 2-pin GPIO9 connector for front + aft photon torpedo LED connections |
-| NeckPCB.zip | BOM_NeckPCB.xlsx | PickAndPlace_NeckPCB.xlsx | Neck PCB |
-| NacellePCB.zip | BOM_NacellePCB.xlsx | PickAndPlace_NacellePCB.xlsx | Nacelle LED controller (used ×2) |
-
-EasyEDA project files in `PCB Design/projects/` — main project: `enterprise pcbs.eprj`.
+| Gerber zip | Schematic | BOM | Pick & Place | Description |
+|------------|-----------|-----|--------------|-------------|
+| BridgePCB1.zip | SCH_BridgePCB1.pdf | BOM_BridgePCB1.xlsx | PickAndPlace_BridgePCB1.xlsx | Saucer PCB 1 |
+| BridgePCB2.zip | SCH_BridgePCB2.pdf | BOM_BridgePCB2.xlsx | PickAndPlace_BridgePCB2.xlsx | Saucer PCB 2 (ESP32-S3, regulators, USB-C) |
+| BridgePCB3.zip | SCH_BridgePCB3.pdf | BOM_BridgePCB3.xlsx | PickAndPlace_BridgePCB3.xlsx | Saucer PCB 3 (DY-SV17F sound player) |
+| EngRoomPCB.zip | — | BOM_EngRoomPCB.xlsx | PickAndPlace_EngRoomPCB.xlsx | Engine room PCB (Xiao ESP32-C3) — **superseded by Photon 2x** (same board plus the GPIO9 aft photon connector; leave that connector unpopulated for a single-photon build) |
+| Engroom Photon 2x.zip | SCH_Engroom Photon 2x.pdf | BOM_Engroom Photon 2x.xlsx | PickAndPlace_Engroom Photon 2x.xlsx | Engine room PCB variant — adds 2-pin GPIO9 connector for front + aft photon torpedo LED connections |
+| NeckPCB.zip | SCH_NeckPCB.pdf | BOM_NeckPCB.xlsx | PickAndPlace_NeckPCB.xlsx | Neck PCB |
+| NacellePCB.zip | SCH_NacellePCB.pdf | BOM_NacellePCB.xlsx | PickAndPlace_NacellePCB.xlsx | Nacelle LED controller (used ×2) |
 
 ---
 

@@ -13,3 +13,6 @@ DEVNOTES.md
 
 # Real cost/pricing data — not for public repo
 COST_TRACKER.csv
+
+# Arduino compile output
+build/
